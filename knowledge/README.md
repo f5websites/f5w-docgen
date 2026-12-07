@@ -76,3 +76,5 @@ along:
   copy written by `f5w-docgen guidance` from this repo's `guidance/` sources.
 - `frameworks/docs-migration-session-brief.md` - the reusable migration
   prompts; a managed copy, same mechanism.
+- `frameworks/beads-workflow.md` - this repo's steps for the global
+  `pickup-bead` and `backlog-review` skills: test gate, docs, ship.
