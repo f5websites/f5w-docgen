@@ -126,6 +126,8 @@ This protocol applies when ending a Beads implementation workflow. It is subordi
   truth for "what work exists in this project." Issue prefix: `docgen-<hash>`
   (renamed from `f5w-docgen-` on 2026-10-22 so bead IDs read apart from the
   product name).
+- **Repo steps for the global `pickup-bead` and `backlog-review` skills:**
+  `knowledge/frameworks/beads-workflow.md`.
 - **TaskCreate / TodoWrite is the ephemeral in-session checklist.** Useful for
   sub-steps inside one bead. Disappears when the session ends. Mark items
   in_progress / completed so Frank can follow along.
